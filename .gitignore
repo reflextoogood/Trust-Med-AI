@@ -1,4 +1,4 @@
-diseases_parsed/
-drugs_parsed/
-submissions/
+/diseases_parsed
+/drugs_parsed
 /trustMed
+/submissions
