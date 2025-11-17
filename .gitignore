@@ -22,22 +22,6 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Data files - now included in repository
-# data/*.faiss
-# data/*.json
-# data/*.jsonl
-# data/diseases_parsed/
-# data/drugs_parsed/
-
-# Evaluation results (keep only most recent comprehensive results and ground truth)
-evaluations/evaluation_with_ground_truth_*.json
-evaluations/comprehensive_evaluation_results_*.json
-!evaluations/ground_truth.json
-!evaluations/comprehensive_evaluation_results_20251117_011410.json
-
-# Evaluation visualizations (generated files - can be regenerated)
-evaluations/*.png
-
 # Logs
 *.log
 backend.log
