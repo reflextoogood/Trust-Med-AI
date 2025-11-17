@@ -22,12 +22,12 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Data files (large, should not be committed)
-data/*.faiss
-data/*.json
-data/*.jsonl
-data/diseases_parsed/
-data/drugs_parsed/
+# Data files - now included in repository
+# data/*.faiss
+# data/*.json
+# data/*.jsonl
+# data/diseases_parsed/
+# data/drugs_parsed/
 
 # Evaluation results (keep only most recent comprehensive results and ground truth)
 evaluations/evaluation_with_ground_truth_*.json
