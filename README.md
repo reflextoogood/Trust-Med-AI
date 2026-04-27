@@ -16,11 +16,11 @@ A medical information assistant that combines trusted medical knowledge graphs w
 
 ## Features
 
-- ✅ Trusted disease & treatment information (Mayo-style knowledge graph)
-- 💊 Drug & supplement monographs (side effects, warnings, interactions)
-- 🧩 Key Recurring Themes (KRTs) from real patient/community discussions
-- 🔗 Links to similar Reddit threads (for human stories)
-- 🤖 Llama-based answer synthesis with clear sections
+- Trusted disease & treatment information (Mayo-style knowledge graph)
+- Drug & supplement monographs (side effects, warnings, interactions)
+- Key Recurring Themes (KRTs) from real patient/community discussions
+- Links to similar Reddit threads (for human stories)
+- Llama-based answer synthesis with clear sections
 
 ## Documentation
 
@@ -30,4 +30,4 @@ A medical information assistant that combines trusted medical knowledge graphs w
 
 ## Important Notes
 
-⚠️ This is **not** a diagnostic tool and does **not** replace a clinician. Always discuss your situation with a licensed healthcare provider.
+This is **not** a diagnostic tool and does **not** replace a clinician. Always discuss your situation with a licensed healthcare provider.
